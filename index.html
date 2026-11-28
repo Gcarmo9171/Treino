@@ -3,6 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Treino – Raphael Ishii Zamataro</title>
+<meta name="robots" content="noindex,nofollow">
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--text:#16181d;--muted:#5b6270;--accent:#d62828;--line:#e3e6ea;--btn:#d62828;--btntext:#fff;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101216;--card:#1a1d23;--text:#f1f2f4;--muted:#a0a7b4;--line:#2a2e36}}
@@ -88,28 +89,49 @@ body{background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg 
 .fbi div{white-space:pre-wrap;margin-top:6px;font-size:.92rem}
 .empty{color:var(--muted);font-size:.9rem;margin-top:14px}
 footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:28px}
+.vid{display:inline-flex;align-items:center;gap:9px;text-decoration:none;background:linear-gradient(135deg,#15181e,#2c1a1d);border-radius:12px;padding:6px 14px 6px 6px}
+.vid .pl{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.68rem;padding-left:2px}
+.vid .t{display:block;font-size:.8rem;font-weight:700;color:#fff;line-height:1.1}
+.vid .y{display:block;font-size:.66rem;color:#aab0bb;line-height:1.2}
+.gen{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:10px 14px;margin:0 0 12px}
+.gen summary{cursor:pointer;font-weight:700;font-size:.92rem}
+.gen p{margin:8px 0 0;font-size:.86rem}
+.kg{display:flex;align-items:center;gap:8px;margin:8px 0 0 34px;font-size:.78rem;color:var(--muted)}
+.kg input{width:120px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-size:.85rem}
+.grid .d{cursor:pointer}
+.grid .d.ok{background:#1f9d55;color:#fff;border-color:#1f9d55;font-weight:700}
+.grid .d.ok i{display:block;font-style:normal;font-size:.7rem;line-height:1}
+.dday{margin:12px 0;padding:10px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:.88rem;text-align:center}
+.cnav{display:flex;gap:8px;justify-content:space-between;margin:8px 0}
+.cnav button:disabled{opacity:.35}
+.stat{grid-template-columns:repeat(3,1fr)!important}
+.ex{position:relative}
+.pen{position:absolute;top:8px;right:8px;border:0;background:transparent;font-size:1rem;padding:4px;opacity:.7}
+.gp{font-size:.76rem;color:var(--muted)}
+select.gs{border:0;background:transparent;color:var(--muted);font-size:.78rem;padding:4px 0;margin-left:6px;max-width:90px}
+.obs{background:var(--bg);border-radius:10px;padding:8px 10px;font-size:.86rem;color:var(--text)!important;white-space:pre-wrap}
 </style>
 </head>
 <body>
 <main>
-<header class="hero"><svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg"><g fill="#fff" fill-opacity="1"><rect x="40" y="46" width="120" height="8" rx="3"></rect><rect x="26" y="30" width="14" height="40" rx="4"></rect><rect x="10" y="38" width="12" height="24" rx="3"></rect><rect x="160" y="30" width="14" height="40" rx="4"></rect><rect x="178" y="38" width="12" height="24" rx="3"></rect></g></svg><p class="k">Treinamento de musculação</p><h1>Planejamento de Treinamento</h1><p class="sub">Aluno: <strong>Raphael Ishii Zamataro</strong></p></header>
+<header class="hero"><svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg"><g fill="#fff" fill-opacity="1"><rect x="40" y="46" width="120" height="8" rx="3"></rect><rect x="26" y="30" width="14" height="40" rx="4"></rect><rect x="10" y="38" width="12" height="24" rx="3"></rect><rect x="160" y="30" width="14" height="40" rx="4"></rect><rect x="178" y="38" width="12" height="24" rx="3"></rect></g></svg><p class="k">Treinamento de musculação</p><h1>Planejamento de Treinamento</h1><p class="sub"><span id="lbl">Aluno:</span> <strong id="aluno"></strong></p></header>
 <div class="hint">Toque em <strong>▶ Assistir ao vídeo</strong> em cada exercício para ver a demonstração no YouTube.</div>
-<div class="stick"><div id="timer"></div><nav class="tabs" id="tabs"></nav></div>
-<div id="app"><h2>Segunda-feira — Quadríceps, adutores e panturrilhas</h2><div class="ex"><b>Cadeira extensora</b><p>Aquecimento: 1 série de 15 reps com carga baixa. Depois, 3 séries unilaterais de 10 reps + 12 reps bilaterais.</p><a class="go" href="https://youtube.com/shorts/OjlRBt6itcc?is=ajyj9eZ4gP5cChby" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Agachamento Smith</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/1oipoiTpbJA?is=gg1pwlGbdYrF8Yww" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Leg press 45°</b><p>4 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/NY5fw4Zaofg?is=nR2xU0_GpD4XBVOH" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Afundo</b><p>3 séries de 10 reps por perna. Evitar rotação do joelho para dentro.</p><a class="go" href="https://youtube.com/shorts/a5zYhGUSp-8?is=Q-Qz6p2GwnGNKY0N" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Cadeira adutora</b><p>4 séries de 12 reps, com 2 segundos de pico de contração.</p><a class="go" href="https://youtube.com/shorts/_uJgg6U7WbE?is=K89rA4simbBJpXXx" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Panturrilha em pé na máquina</b><p>3 séries de 12 a 15 reps</p><a class="go" href="https://youtube.com/shorts/o1CyKLbUPAM?is=9wzm00j4h_qBVaP1" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Panturrilha no banco (sóleo)</b><p>3 séries de 12 a 15 reps</p><a class="go" href="https://youtube.com/shorts/91bIKBrR4Wo?is=eMpdfuKMfLNwy2YJ" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><h2>Terça-feira — Peitoral e abdômen</h2><div class="ex"><b>Supino reto</b><p>1 série de aquecimento de 15 reps + 3 séries de 10 a 12 reps.</p><a class="go" href="https://youtube.com/shorts/UHa9U-O09_U?is=PYPQXWjttJsqd-DO" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Supino inclinado na máquina</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/KK5ZSj22h7s?is=0_SqYFMkLSeEq_0W" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Crucifixo na máquina</b><p>3 séries de 10 reps + 10 flexões de braço.</p><a class="go" href="https://youtube.com/shorts/MENdoLpyj7c?is=060hDoVHM4Qzu9jZ" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Crossover na polia alta</b><p>3 séries de 12 a 15 reps</p><a class="go" href="https://youtube.com/shorts/Zbe2qZIeN9o?is=6w2FW37PrwhI0dxS" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Abdominal prancha</b><p>3 séries de 45 segundos.</p><a class="go" href="https://youtube.com/shorts/uxPlAbWFUDs?is=DucFONsepG4JUx84" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Abdominal supra</b><p>3 séries de 12 a 15 reps</p><a class="go" href="https://youtube.com/shorts/vRDR_MmFHcI?is=RlvnbIiS80kJtVFh" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><h2>Quarta-feira — Costas, trapézio e posterior de ombro</h2><div class="ex"><b>Puxada frontal pronada</b><p>1 série de aquecimento de 15 reps + 3 séries de 10 a 12 reps.</p><a class="go" href="https://youtube.com/shorts/_2MfZAj98tk?is=xz876Yi8ca5RWgr5" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Remada baixa (triângulo)</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/7lc8Ow4vIwA?is=QXSU6GOh4oAUlFQ8" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Remada articulada na máquina</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/r4EmE8I74BQ?is=Mgc9-LzNr-laD7cC" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Remada curvada supinada com barra</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/w7j9nPqxTH4?is=1AwI_-PL10D0yDse" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Crucifixo inverso + encolhimento com halteres</b><p>3 séries de 12 reps + 10 reps de encolhimento.</p><a class="go" href="https://youtube.com/shorts/wUT3hmnzq3c?is=gyaQgIvzrflQTMs4" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><h2>Quinta-feira — Posterior de coxa e glúteos</h2><div class="ex"><b>Mesa flexora</b><p>1 série de aquecimento de 15 reps + 3 séries de 10 a 12 reps.</p><a class="go" href="https://youtube.com/shorts/IXg1PQ_5gmw?is=iNw0TzsiyWoKd9B6" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Cadeira flexora</b><p>3 séries de 10 reps + 10 segundos de isometria.</p><a class="go" href="https://youtube.com/shorts/T46yKiz8laY?is=-QfI_JNirIYCVdpA" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Stiff com halteres</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/SRVkwwXk7I4?is=8XpnH_D_lYyUwwF8" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Elevação pélvica</b><p>3 séries de 10 a 12 reps, com carga moderada a alta.</p><a class="go" href="https://youtube.com/shorts/5_7Wik-lfQs?is=_9O_a73nJeKn6jll" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Cadeira abdutora</b><p>3 séries de 12 a 15 reps</p><a class="go" href="https://youtube.com/shorts/zd06DHpjRmY?is=5FBfFDATVTCYEgiR" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Búlgaro</b><p>3 séries de 10 reps por perna.</p><a class="go" href="https://youtube.com/shorts/0KQOdTvfc5A?is=g6YoQAd6JjTcFzAI" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><h2>Sexta-feira — Ombro, bíceps e tríceps</h2><div class="ex"><b>Elevação frontal e lateral alternadas</b><p>3 séries de 10 reps + 10 reps</p><a class="go" href="https://youtube.com/shorts/Ik9Ml3asYhA?is=nnrzXQGvQJCIkrs2" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Rosca direta</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/fjS0CqDR4v8?is=EGPY-8Y2JZVbg5mq" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Rosca alternada com halteres</b><p>3 séries de 10 reps por braço</p><a class="go" href="https://youtube.com/shorts/xXp3mV3OOZo?is=b7Q0Qf7LuZMXbwWt" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Rosca martelo na corda</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/EdsGRhdAye0?is=b_iBIUvpF5DjMMVc" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Tríceps pulley com barra</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/M88Bt4MMpkI?is=vBUCUmepTpp66BIR" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Tríceps francês com halter</b><p>3 séries de 10 a 12 reps</p><a class="go" href="https://youtube.com/shorts/p-OAbXm7cCs?is=-SczhV-iyU7cAES7" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div><div class="ex"><b>Tríceps corda</b><p>3 séries em drop set de 8 reps, baixando a carga a cada série.</p><a class="go" href="https://youtube.com/shorts/NBDenNTadGs?is=6k0whjOBaMmq7eTW" target="_blank" rel="noopener">▶ Assistir ao vídeo</a></div></div>
-<noscript><p class="hint">Para usar o cronômetro, as caixinhas e o feedback, abra esta página no navegador (Safari ou Chrome) com o JavaScript ativado.</p></noscript>
+<div id="gen"></div><div class="stick"><div id="timer"></div><nav class="tabs" id="tabs"></nav></div>
+<div id="app"></div>
 <section class="fb" id="fb"></section>
-<footer>Treinamento de musculação • Raphael Ishii Zamataro</footer>
+<footer></footer>
 </main>
-<script type="application/json" id="data">[{"d":"Segunda","f":"Quadríceps, adutores e panturrilhas","e":[["Cadeira extensora","Aquecimento: 1 série de 15 reps com carga baixa. Depois, 3 séries unilaterais de 10 reps + 12 reps bilaterais.","https://youtube.com/shorts/OjlRBt6itcc?is=ajyj9eZ4gP5cChby"],["Agachamento Smith","3 séries de 10 a 12 reps","https://youtube.com/shorts/1oipoiTpbJA?is=gg1pwlGbdYrF8Yww"],["Leg press 45°","4 séries de 10 a 12 reps","https://youtube.com/shorts/NY5fw4Zaofg?is=nR2xU0_GpD4XBVOH"],["Afundo","3 séries de 10 reps por perna. Evitar rotação do joelho para dentro.","https://youtube.com/shorts/a5zYhGUSp-8?is=Q-Qz6p2GwnGNKY0N"],["Cadeira adutora","4 séries de 12 reps, com 2 segundos de pico de contração.","https://youtube.com/shorts/_uJgg6U7WbE?is=K89rA4simbBJpXXx"],["Panturrilha em pé na máquina","3 séries de 12 a 15 reps","https://youtube.com/shorts/o1CyKLbUPAM?is=9wzm00j4h_qBVaP1"],["Panturrilha no banco (sóleo)","3 séries de 12 a 15 reps","https://youtube.com/shorts/91bIKBrR4Wo?is=eMpdfuKMfLNwy2YJ"]]},{"d":"Terça","f":"Peitoral e abdômen","e":[["Supino reto","1 série de aquecimento de 15 reps + 3 séries de 10 a 12 reps.","https://youtube.com/shorts/UHa9U-O09_U?is=PYPQXWjttJsqd-DO"],["Supino inclinado na máquina","3 séries de 10 a 12 reps","https://youtube.com/shorts/KK5ZSj22h7s?is=0_SqYFMkLSeEq_0W"],["Crucifixo na máquina","3 séries de 10 reps + 10 flexões de braço.","https://youtube.com/shorts/MENdoLpyj7c?is=060hDoVHM4Qzu9jZ"],["Crossover na polia alta","3 séries de 12 a 15 reps","https://youtube.com/shorts/Zbe2qZIeN9o?is=6w2FW37PrwhI0dxS"],["Abdominal prancha","3 séries de 45 segundos.","https://youtube.com/shorts/uxPlAbWFUDs?is=DucFONsepG4JUx84"],["Abdominal supra","3 séries de 12 a 15 reps","https://youtube.com/shorts/vRDR_MmFHcI?is=RlvnbIiS80kJtVFh"]]},{"d":"Quarta","f":"Costas, trapézio e posterior de ombro","e":[["Puxada frontal pronada","1 série de aquecimento de 15 reps + 3 séries de 10 a 12 reps.","https://youtube.com/shorts/_2MfZAj98tk?is=xz876Yi8ca5RWgr5"],["Remada baixa (triângulo)","3 séries de 10 a 12 reps","https://youtube.com/shorts/7lc8Ow4vIwA?is=QXSU6GOh4oAUlFQ8"],["Remada articulada na máquina","3 séries de 10 a 12 reps","https://youtube.com/shorts/r4EmE8I74BQ?is=Mgc9-LzNr-laD7cC"],["Remada curvada supinada com barra","3 séries de 10 a 12 reps","https://youtube.com/shorts/w7j9nPqxTH4?is=1AwI_-PL10D0yDse"],["Crucifixo inverso + encolhimento com halteres","3 séries de 12 reps + 10 reps de encolhimento.","https://youtube.com/shorts/wUT3hmnzq3c?is=gyaQgIvzrflQTMs4"]]},{"d":"Quinta","f":"Posterior de coxa e glúteos","e":[["Mesa flexora","1 série de aquecimento de 15 reps + 3 séries de 10 a 12 reps.","https://youtube.com/shorts/IXg1PQ_5gmw?is=iNw0TzsiyWoKd9B6"],["Cadeira flexora","3 séries de 10 reps + 10 segundos de isometria.","https://youtube.com/shorts/T46yKiz8laY?is=-QfI_JNirIYCVdpA"],["Stiff com halteres","3 séries de 10 a 12 reps","https://youtube.com/shorts/SRVkwwXk7I4?is=8XpnH_D_lYyUwwF8"],["Elevação pélvica","3 séries de 10 a 12 reps, com carga moderada a alta.","https://youtube.com/shorts/5_7Wik-lfQs?is=_9O_a73nJeKn6jll"],["Cadeira abdutora","3 séries de 12 a 15 reps","https://youtube.com/shorts/zd06DHpjRmY?is=5FBfFDATVTCYEgiR"],["Búlgaro","3 séries de 10 reps por perna.","https://youtube.com/shorts/0KQOdTvfc5A?is=g6YoQAd6JjTcFzAI"]]},{"d":"Sexta","f":"Ombro, bíceps e tríceps","e":[["Elevação frontal e lateral alternadas","3 séries de 10 reps + 10 reps","https://youtube.com/shorts/Ik9Ml3asYhA?is=nnrzXQGvQJCIkrs2"],["Rosca direta","3 séries de 10 a 12 reps","https://youtube.com/shorts/fjS0CqDR4v8?is=EGPY-8Y2JZVbg5mq"],["Rosca alternada com halteres","3 séries de 10 reps por braço","https://youtube.com/shorts/xXp3mV3OOZo?is=b7Q0Qf7LuZMXbwWt"],["Rosca martelo na corda","3 séries de 10 a 12 reps","https://youtube.com/shorts/EdsGRhdAye0?is=b_iBIUvpF5DjMMVc"],["Tríceps pulley com barra","3 séries de 10 a 12 reps","https://youtube.com/shorts/M88Bt4MMpkI?is=vBUCUmepTpp66BIR"],["Tríceps francês com halter","3 séries de 10 a 12 reps","https://youtube.com/shorts/p-OAbXm7cCs?is=-SczhV-iyU7cAES7"],["Tríceps corda","3 séries em drop set de 8 reps, baixando a carga a cada série.","https://youtube.com/shorts/NBDenNTadGs?is=6k0whjOBaMmq7eTW"]]}]</script>
+<script type="application/json" id="data">{"a": [{"id": "raphael-ishii", "n": "Raphael Ishii Zamataro", "treino": [{"d": "Segunda", "f": "Quadríceps, adutores e panturrilhas", "e": [["Cadeira extensora", "Aquecimento: 1 série de 15 reps com carga baixa. Depois, 3 séries unilaterais de 10 reps + 12 reps bilaterais.", "https://youtube.com/shorts/OjlRBt6itcc?is=ajyj9eZ4gP5cChby", null, "neutra"], ["Agachamento Smith", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/1oipoiTpbJA?is=gg1pwlGbdYrF8Yww"], ["Leg press 45°", "4 séries de 10 a 12 reps", "https://youtube.com/shorts/NY5fw4Zaofg?is=nR2xU0_GpD4XBVOH"], ["Afundo", "3 séries de 10 reps por perna. Evitar rotação do joelho para dentro.", "https://youtube.com/shorts/a5zYhGUSp-8?is=Q-Qz6p2GwnGNKY0N"], ["Cadeira adutora", "4 séries de 12 reps, com 2 segundos de pico de contração.", "https://youtube.com/shorts/_uJgg6U7WbE?is=K89rA4simbBJpXXx"], ["Panturrilha em pé na máquina", "3 séries de 12 a 15 reps", "https://youtube.com/shorts/o1CyKLbUPAM?is=9wzm00j4h_qBVaP1"], ["Panturrilha no banco (sóleo)", "3 séries de 12 a 15 reps", "https://youtube.com/shorts/91bIKBrR4Wo?is=eMpdfuKMfLNwy2YJ"]]}, {"d": "Terça", "f": "Peitoral e abdômen", "e": [["Supino reto", "1 série de aquecimento de 15 reps + 3 séries de 10 a 12 reps.", "https://youtube.com/shorts/UHa9U-O09_U?is=PYPQXWjttJsqd-DO"], ["Supino inclinado na máquina", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/KK5ZSj22h7s?is=0_SqYFMkLSeEq_0W"], ["Crucifixo na máquina", "3 séries de 10 reps + 10 flexões de braço.", "https://youtube.com/shorts/MENdoLpyj7c?is=060hDoVHM4Qzu9jZ"], ["Crossover na polia alta", "3 séries de 12 a 15 reps", "https://youtube.com/shorts/Zbe2qZIeN9o?is=6w2FW37PrwhI0dxS"], ["Abdominal prancha", "3 séries de 45 segundos.", "https://youtube.com/shorts/uxPlAbWFUDs?is=DucFONsepG4JUx84"], ["Abdominal supra", "3 séries de 12 a 15 reps", "https://youtube.com/shorts/vRDR_MmFHcI?is=RlvnbIiS80kJtVFh"]]}, {"d": "Quarta", "f": "Costas, trapézio e posterior de ombro", "e": [["Puxada frontal pronada", "1 série de aquecimento de 15 reps + 3 séries de 10 a 12 reps.", "https://youtube.com/shorts/_2MfZAj98tk?is=xz876Yi8ca5RWgr5"], ["Remada baixa (triângulo)", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/7lc8Ow4vIwA?is=QXSU6GOh4oAUlFQ8"], ["Remada articulada na máquina", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/r4EmE8I74BQ?is=Mgc9-LzNr-laD7cC"], ["Remada curvada supinada com barra", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/w7j9nPqxTH4?is=1AwI_-PL10D0yDse"], ["Crucifixo inverso + encolhimento com halteres", "3 séries de 12 reps + 10 reps de encolhimento.", "https://youtube.com/shorts/wUT3hmnzq3c?is=gyaQgIvzrflQTMs4"]]}, {"d": "Quinta", "f": "Posterior de coxa e glúteos", "e": [["Mesa flexora", "1 série de aquecimento de 15 reps + 3 séries de 10 a 12 reps.", "https://youtube.com/shorts/IXg1PQ_5gmw?is=iNw0TzsiyWoKd9B6"], ["Cadeira flexora", "3 séries de 10 reps + 10 segundos de isometria.", "https://youtube.com/shorts/T46yKiz8laY?is=-QfI_JNirIYCVdpA"], ["Stiff com halteres", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/SRVkwwXk7I4?is=8XpnH_D_lYyUwwF8"], ["Elevação pélvica", "3 séries de 10 a 12 reps, com carga moderada a alta.", "https://youtube.com/shorts/5_7Wik-lfQs?is=_9O_a73nJeKn6jll"], ["Cadeira abdutora", "3 séries de 12 a 15 reps", "https://youtube.com/shorts/zd06DHpjRmY?is=5FBfFDATVTCYEgiR"], ["Búlgaro", "3 séries de 10 reps por perna.", "https://youtube.com/shorts/0KQOdTvfc5A?is=g6YoQAd6JjTcFzAI"]]}, {"d": "Sexta", "f": "Ombro, bíceps e tríceps", "e": [["Elevação frontal e lateral alternadas", "3 séries de 10 reps + 10 reps", "https://youtube.com/shorts/Ik9Ml3asYhA?is=nnrzXQGvQJCIkrs2"], ["Rosca direta", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/fjS0CqDR4v8?is=EGPY-8Y2JZVbg5mq"], ["Rosca alternada com halteres", "3 séries de 10 reps por braço", "https://youtube.com/shorts/xXp3mV3OOZo?is=b7Q0Qf7LuZMXbwWt"], ["Rosca martelo na corda", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/EdsGRhdAye0?is=b_iBIUvpF5DjMMVc"], ["Tríceps pulley com barra", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/M88Bt4MMpkI?is=vBUCUmepTpp66BIR"], ["Tríceps francês com halter", "3 séries de 10 a 12 reps", "https://youtube.com/shorts/p-OAbXm7cCs?is=-SczhV-iyU7cAES7"], ["Tríceps corda", "3 séries em drop set de 8 reps, baixando a carga a cada série.", "https://youtube.com/shorts/NBDenNTadGs?is=6k0whjOBaMmq7eTW"]]}], "px": "", "api": "raphael-5d8e3b"}]}</script>
 <script>
-var SRC="<!DOCTYPE html>\n"+document.documentElement.outerHTML;
-var D=JSON.parse(document.getElementById("data").textContent);
+/* COLE ABAIXO o endereço do Google Apps Script (termina em /exec). Enquanto estiver vazio, tudo fica só no aparelho do aluno e o feedback abre o e-mail dele. */
+var API_URL="https://script.google.com/macros/s/AKfycbzp6iNiY8WInvzN__VqcrSuNi71giQNgPxF2YNEBGqg9eqxEtZam2PzOzVVQZdsuWRocw/exec",API_ID="",PROF_EMAIL="gcarmo917@gmail.com";
+var DB=JSON.parse(document.getElementById("data").textContent),D=[],SID=null,PX="";
 var tabs=document.getElementById("tabs"),app=document.getElementById("app");
 var owner=false,art=null,cur=0,editing=null,busy=false,msg="";
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
 function save(){
   if(!art||busy)return;busy=true;
-  var json=JSON.stringify(D).replace(/</g,"\\u003c");
+  var json=JSON.stringify(DB).replace(/</g,"\\u003c");
   var html=SRC.replace(/(<script type="application\/json" id="data">)[\s\S]*?(<\/script>)/,function(m,a,b){return a+json+b});
   art.publish(html).catch(function(e){busy=false;if(e&&e.code!=="conflict"){msg="Não foi possível salvar. Tente de novo.";show(cur)}});
 }
@@ -122,32 +144,71 @@ function setLink(i,j,val){
   }
   msg="";editing=null;show(cur);save();
 }
-function LSget(k){try{return localStorage.getItem(k)}catch(e){return null}}
-function LSset(k,v){try{if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}}
+function LSget(k){try{return localStorage.getItem(PX+k)}catch(e){return null}}
+function LSset(k,v){try{if(v===null)localStorage.removeItem(PX+k);else localStorage.setItem(PX+k,v)}catch(e){}}
+function qGet(){try{return JSON.parse(LSget("t.q")||"[]")}catch(e){return []}}
+function qSet(q){LSset("t.q",JSON.stringify(q.slice(-300)))}
+var qBusy=false;
+function qAdd(op){if(!API_URL)return;var q=qGet();q.push(op);qSet(q);qFlush()}
+async function qFlush(){
+  if(!API_URL||qBusy)return;qBusy=true;
+  try{while(true){var q=qGet();if(!q.length)break;
+    var r=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(q[0])});
+    var j=await r.json();if(!j||!j.ok)break;
+    q=qGet();q.shift();qSet(q)}}catch(e){}
+  qBusy=false;
+}
+function pull(){
+  if(!API_URL||!API_ID)return;
+  fetch(API_URL+"?id="+encodeURIComponent(API_ID)).then(function(r){return r.json()}).then(function(j){
+    if(!j||!j.ok)return;var ch=false,h=getHist(),kg=getKg();
+    for(var k in (j.sessoes||{})){var ms=j.sessoes[k]*1000;if(!(k in h)||ms>h[k]){h[k]=ms;ch=true}}
+    for(var k2 in (j.cargas||{})){if(!kg[k2]){kg[k2]={v:j.cargas[k2],at:0};ch=true}}
+    if(ch){setHist(h);LSset("t.kg",JSON.stringify(kg));var ae=document.activeElement;if(cur===D.length)showCal();else if(cur<D.length&&!(ae&&ae.matches&&ae.matches("input,textarea")))show(cur)}
+  }).catch(function(){});
+  qFlush();
+}
 function getChecks(){try{return JSON.parse(LSget("t.checks")||"{}")}catch(e){return {}}}
 function countDone(i){var c=getChecks(),n=0;D[i].e.forEach(function(e,j){if(c[i+"-"+j])n++});return n}
 function show(i){
   if(i===D.length){showCal();return}
+  if(i===D.length+1){showFbs();return}
   cur=i;renderFB();var x=D[i],checks=getChecks();
   [].forEach.call(tabs.children,function(b,j){b.className=j===i?"on":""});
   var h=owner?'<div class="bar">Modo editor: cole o link do vídeo no campo do exercício e toque em Salvar. Só você vê isso.</div>':"";
-  h+='<h2>'+x.d+'-feira</h2><p class="focus">'+esc(x.f)+'</p><p class="prog" id="prog"></p>';
+  h+='<h2>'+x.d+(TPL?'':'-feira')+'</h2><p class="focus">'+esc(x.f)+'</p><p class="prog" id="prog"></p>';
   x.e.forEach(function(e,j){
     var key=i+"-"+j;
-    h+='<div class="ex'+(checks[key]?' done':'')+'"><label class="top"><input type="checkbox" data-chk="'+key+'"'+(checks[key]?' checked':'')+'><b>'+esc(e[0])+'</b></label><p class="ind">'+esc(e[1])+'</p><div class="ind">';
+    h+='<div class="ex'+(checks[key]?' done':'')+'">'+(owner?'<button class="pen" data-pen="'+key+'">✏️</button>':'')+(owner&&editing==="n"+key?'<div class="own" style="margin:0 34px 8px 0"><div class="row"><input id="nn-'+key+'" value="'+esc(e[0])+'"><button data-nsave="'+key+'">Salvar</button></div></div>':'')+'<label class="top"><input type="checkbox" data-chk="'+key+'"'+(checks[key]?' checked':'')+'><b>'+esc(e[0])+'</b></label><p class="ind">'+esc(e[1])+(e[4]&&!owner?' <span class="gp">· Pegada '+esc(e[4])+'</span>':'')+'</p><div class="ind">';
     if(e[2]&&/^https:\/\//i.test(e[2])){
-      h+='<a class="go" href="'+esc(e[2])+'" target="_blank" rel="noopener">▶ Assistir ao vídeo</a>';
+      h+='<a class="vid" href="'+esc(e[2])+'" target="_blank" rel="noopener"><span class="pl">▶</span><span><span class="t">Assistir ao vídeo</span><span class="y">YouTube</span></span></a>';
       if(owner&&editing!==key)h+=' <button class="alt" data-edit="'+key+'">Alterar link</button>';
     }else if(!owner){h+='<span class="soon">Vídeo em breve</span>'}
     if(owner&&(!e[2]||editing===key)){
       h+='<div class="own"><div class="row"><input type="url" inputmode="url" placeholder="Cole o link do YouTube aqui" value="'+esc(e[2]||"")+'" id="in-'+key+'"><button data-save="'+key+'">Salvar</button></div></div>';
     }
-    h+='</div></div>';
+    if(owner)h+=' <button class="alt" data-del="'+key+'">Remover</button>';
+    if(owner)h+=' <button class="alt" data-obs="'+key+'">📝 Observação</button> <select class="gs" data-grip="'+key+'"><option value="">Pegada</option>'+["neutra","pronada","supinada"].map(function(g){return '<option'+(e[4]===g?' selected':'')+'>'+g+'</option>'}).join("")+'</select>';
+    h+='</div>';
+    if(e[3]&&editing!=="o"+key)h+='<p class="ind obs">📝 '+esc(e[3])+'</p>';
+    if(owner&&editing==="o"+key)h+='<div class="own ind"><textarea id="ob-'+key+'" placeholder="Observação para o aluno neste exercício" style="width:100%;min-height:70px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;font-size:.9rem">'+esc(e[3]||"")+'</textarea><button data-osave="'+key+'" style="margin-top:6px">Salvar observação</button></div>';
+    h+=kgRow(x,e);h+='</div>';
   });
+  if(!x.e.length&&!owner)h+='<p class="empty">O treino deste dia ainda não foi cadastrado.</p>';
+  if(owner)h+='<div class="own" style="margin-top:14px"><input id="nx" list="lib" placeholder="Nome do exercício"><datalist id="lib">'+(DB.lib||[]).map(function(z){return '<option value="'+esc(z.n)+'">'}).join("")+'</datalist><input id="nd" placeholder="Séries, repetições e observações" style="margin-top:6px"><button data-add style="margin-top:6px">+ Adicionar exercício</button></div><div class="own"><div class="row"><input id="nf" placeholder="Foco do dia (ex.: Peito e tríceps)" value="'+esc(x.f||"")+'"><button data-foc>Salvar foco</button></div></div>';
   if(msg)h+='<div class="msg">'+esc(msg)+'</div>';
   app.innerHTML=h;
   updProg();
   [].forEach.call(app.querySelectorAll("[data-save]"),function(b){b.onclick=function(){var k=b.getAttribute("data-save").split("-");setLink(+k[0],+k[1],document.getElementById("in-"+k.join("-")).value)}});
+  var q=function(a,f){var b=app.querySelector(a);if(b)b.onclick=f};
+  q("[data-add]",function(){var n=document.getElementById("nx").value.trim();if(!n){msg="Escreva o nome do exercício";show(cur);return}var L=(DB.lib||[]).filter(function(z){return z.n.toLowerCase()===n.toLowerCase()})[0];D[cur].e.push([n,document.getElementById("nd").value.trim(),L&&L.l?L.l:null]);msg="";show(cur);save()});
+  q("[data-foc]",function(){D[cur].f=document.getElementById("nf").value.trim();show(cur);save()});
+  [].forEach.call(app.querySelectorAll("[data-pen]"),function(b){b.onclick=function(){var k=b.getAttribute("data-pen");editing=editing==="n"+k?null:"n"+k;show(cur)}});
+  [].forEach.call(app.querySelectorAll("[data-nsave]"),function(b){b.onclick=function(){var k=b.getAttribute("data-nsave"),v=document.getElementById("nn-"+k).value.trim();if(v)D[cur].e[+k.split("-")[1]][0]=v;editing=null;show(cur);save()}});
+  [].forEach.call(app.querySelectorAll("[data-grip]"),function(x){x.onchange=function(){var j=+x.getAttribute("data-grip").split("-")[1];D[cur].e[j][4]=x.value||null;save()}});
+  [].forEach.call(app.querySelectorAll("[data-obs]"),function(b){b.onclick=function(){var k=b.getAttribute("data-obs");editing=editing==="o"+k?null:"o"+k;show(cur)}});
+  [].forEach.call(app.querySelectorAll("[data-osave]"),function(b){b.onclick=function(){var k=b.getAttribute("data-osave"),j=+k.split("-")[1],v=document.getElementById("ob-"+k).value.trim();D[cur].e[j][3]=v||null;editing=null;show(cur);save()}});
+  [].forEach.call(app.querySelectorAll("[data-del]"),function(b){b.onclick=function(){if(b.getAttribute("data-a")){D[cur].e.splice(+b.getAttribute("data-del").split("-")[1],1);LSset("t.checks",null);show(cur);save();return}b.setAttribute("data-a","1");b.textContent="Toque de novo para remover"}});
   [].forEach.call(app.querySelectorAll("[data-edit]"),function(b){b.onclick=function(){editing=b.getAttribute("data-edit");msg="";show(cur)}});
   [].forEach.call(app.querySelectorAll("[data-chk]"),function(c){c.onchange=function(){
     var k=c.getAttribute("data-chk"),all=getChecks();
@@ -156,23 +217,32 @@ function show(i){
     c.closest(".ex").className="ex"+(c.checked?" done":"");
     updProg();updWA();
   }});
-  try{history.replaceState(null,"","#"+x.d.toLowerCase())}catch(err){}
+  [].forEach.call(app.querySelectorAll("[data-kg]"),function(i){i.onchange=function(){var all=getKg(),k=i.getAttribute("data-kg"),v=i.value.trim();if(v)all[k]={v:v,at:Date.now()};else delete all[k];LSset("t.kg",JSON.stringify(all));if(v)qAdd({tipo:"carga",id:API_ID,nome:NOME,dia:D[cur].d,ex:k.split("|").slice(1).join("|"),kg:v})}});
+  
 }
+function getKg(){try{return JSON.parse(LSget("t.kg")||"{}")}catch(e){return {}}}
+function kgRow(x,e){var k=x.d+"|"+e[0],v=(getKg()[k]||{}).v||"";return '<div class="kg"><span>Cargas (kg)</span><input data-kg="'+esc(k)+'" value="'+esc(v)+'" placeholder="ex.: 20" maxlength="24" autocomplete="off"></div>'}
 function updProg(){var p=document.getElementById("prog");if(p)p.textContent=countDone(cur)+" de "+D[cur].e.length+" exercícios feitos"}
 
 /* ---- frequência ---- */
 function dkey(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
-function getHist(){try{return JSON.parse(LSget("t.hist")||"{}")}catch(e){return {}}}
+function ckn(){return "th_"+(PX||"r").replace(/[^a-z0-9]/gi,"")}
+function getHist(){var a={},b={};try{a=JSON.parse(LSget("t.hist")||"{}")}catch(e){}
+  try{var m=document.cookie.match(new RegExp("(?:^|; )"+ckn()+"=([^;]*)"));if(m)b=JSON.parse(decodeURIComponent(m[1]))}catch(e){}
+  for(var k in b){if(!(k in a)||b[k]>a[k])a[k]=b[k]}return a}
+function setHist(h){LSset("t.hist",JSON.stringify(h));try{var o={},lim=dkey(new Date(Date.now()-150*864e5));for(var k in h){if(k>=lim)o[k]=h[k]}document.cookie=ckn()+"="+encodeURIComponent(JSON.stringify(o))+"; max-age=31536000; path=/; SameSite=Lax"}catch(e){}}
 function recordSession(st,en){
   if(!st||!en||LSget("t.rec")===String(en))return;
   var h=getHist(),k=dkey(new Date(st));
   h[k]=(h[k]||0)+(en-st);
-  LSset("t.hist",JSON.stringify(h));LSset("t.rec",String(en));
+  setHist(h);LSset("t.rec",String(en));qAdd({tipo:"sessao",id:API_ID,nome:NOME,dia:k,s:Math.round(h[k]/1000)});
 }
 var START=new Date(2026,10,24); /* 24/11/2026 */
+var coff=0;
 function cycle(){
   var now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),k=0;
-  if(today>=START){k=(today.getFullYear()-START.getFullYear())*12+(today.getMonth()-START.getMonth());if(today.getDate()<24)k--;}
+  if(CUR&&CUR.cal){return {a:START,b:new Date(CUR.cal.f[0],CUR.cal.f[1],CUR.cal.f[2]+1),today:today}}
+  if(today>=START){k=(today.getFullYear()-START.getFullYear())*12+(today.getMonth()-START.getMonth());if(today.getDate()<24)k--;}k+=coff;
   var a=new Date(2026,10+k,24),b=new Date(2026,11+k,24);
   return {a:a,b:b,today:today};
 }
@@ -182,28 +252,32 @@ function showCal(){
   cur=D.length;
   [].forEach.call(tabs.children,function(b,j){b.className=j===D.length?"on":""});
   fb.style.display="none";
-  var c=cycle(),h=getHist(),last=new Date(c.b.getFullYear(),c.b.getMonth(),c.b.getDate()-1),days=[],pre=false,d=new Date(pre?c.today:c.a),n=0,tot=0,list=[];
+  var c=cycle(),h=getHist(),last=new Date(c.b.getFullYear(),c.b.getMonth(),c.b.getDate()-1),days=[],pre=c.today<START,d=new Date(pre?c.today:c.a),n=0,tot=0,list=[];
   while(d<c.b){days.push(new Date(d));d.setDate(d.getDate()+1)}
   days.forEach(function(x){var k=dkey(x);if(h[k]){n++;tot+=h[k];list.push([x,h[k]])}});
-  var html='<div class="cal"><h2>Frequência de treino</h2><p class="per">Ciclo de '+dm(c.a)+' a '+dm(last)+'. No dia '+dm(c.b)+' começa um novo calendário.</p>';
+  var html='<div class="cal"><h2>Frequência de treino</h2><p class="per">Ciclo de '+dm(c.a)+' a '+dm(last)+'.'+(CUR&&CUR.cal?'':' No dia '+dm(c.b)+' começa um novo calendário.')+'</p>';
+  if(!(CUR&&CUR.cal)){html+='<div class="cnav"><button class="alt" data-co="-1"'+(c.a>START?'':' disabled')+'>‹ Ciclo anterior</button><button class="alt" data-co="1"'+(coff<0?'':' disabled')+'>Próximo ›</button></div>'}
   if(pre)html+='<p class="per">Hoje (teste) aparece tracejado e será apagado automaticamente a partir de '+dm(START)+'.</p>';
-  html+='<div class="stat"><div><b>'+n+'</b><span>treinos no ciclo</span></div><div><b>'+(n?fmt(Math.round(tot/n)):"–")+'</b><span>tempo médio</span></div></div>';
+  html+='<div class="stat"><div><b>'+n+'</b><span>treinos no ciclo</span></div><div><b>'+(n?fmt(Math.round(tot/n)):"–")+'</b><span>tempo médio</span></div><div><b>'+(n?fmt(tot):"–")+'</b><span>tempo total</span></div></div>';
   html+='<div class="grid">';
   ["Seg","Ter","Qua","Qui","Sex","Sáb","Dom"].forEach(function(w){html+='<div class="wd">'+w+'</div>'});
   var lead=(days[0].getDay()+6)%7;for(var i=0;i<lead;i++)html+='<div></div>';
   days.forEach(function(x){
     var k=dkey(x),cls="d"+(x<START?" test":"")+(x>c.today?" fut":"")+(x.getTime()===c.today.getTime()?" today":"")+(h[k]?" ok":"");
-    html+='<div class="'+cls+'">'+x.getDate()+(h[k]?'<i>✓</i>':'')+'</div>';
+    html+='<div class="'+cls+'" data-k="'+k+'">'+x.getDate()+(h[k]?'<i>✓</i>':'')+'</div>';
   });
-  html+='</div>';
+  html+='</div><div id="dday" class="dday">Toque em um dia para ver o tempo de treino.</div>';
   if(list.length){
-    html+='<ul class="hlist">';
-    list.slice().reverse().forEach(function(it){html+='<li>Treino do dia '+pad(it[0].getDate())+' finalizado <span>· '+fmt(it[1])+(it[0]<START?' (teste)':'')+'</span></li>'});
+    html+='<h3 style="margin:14px 0 4px;font-size:.95rem">Relatório do ciclo</h3><ul class="hlist">';
+    list.slice().reverse().forEach(function(it){html+='<li>Treino de '+dm(it[0])+' finalizado <span>· '+fmt(it[1])+(it[0]<START?' (teste)':'')+'</span></li>'});
     html+='</ul>';
   }else html+='<p class="empty">Nenhum treino finalizado neste ciclo ainda. Ao tocar em “Finalizar treino”, o dia aparece aqui com o tempo.</p>';
-  html+='</div>';
+  html+='<p class="per" style="margin-top:12px">Seus treinos ficam salvos neste aparelho. Use sempre o mesmo celular e navegador, e toque em Finalizar treino para o dia aparecer aqui.</p></div>';
   app.innerHTML=html;
-  try{history.replaceState(null,"","#frequencia")}catch(err){}
+  [].forEach.call(app.querySelectorAll("[data-co]"),function(b){b.onclick=function(){coff+=+b.getAttribute("data-co");showCal()}});
+  var dd=document.getElementById("dday");
+  [].forEach.call(app.querySelectorAll("[data-k]"),function(c){c.onclick=function(){var k=c.getAttribute("data-k"),v=h[k],p=k.split("-");dd.textContent=v?("Dia "+p[2]+"/"+p[1]+": treino de "+fmt(v)+" ✓"):("Dia "+p[2]+"/"+p[1]+": sem treino registrado")}});
+  
 }
 
 function twoTap(btn,txt,fn){var o=btn.textContent;btn.onclick=function(){if(btn.getAttribute("data-arm")){fn();return}btn.setAttribute("data-arm","1");btn.textContent=txt;setTimeout(function(){btn.removeAttribute("data-arm");btn.textContent=o},4000)}}
@@ -229,39 +303,160 @@ function renderTimer(){
 }
 
 /* ---- feedback ---- */
-var FEEDBACK_EMAIL="gcarmo917@gmail.com";
-var NOME="Raphael Ishii Zamataro",DK=["seg","ter","qua","qui","sex"],dbx=null,uid=null,isAdmin=false;
+var NOME="",DK=["seg","ter","qua","qui","sex"],dbx=null,uid=null,isAdmin=false;
 var fb=document.getElementById("fb");
 function updWA(){}
 function fdt(ms){var d=new Date(ms);return pad(d.getDate())+"/"+pad(d.getMonth()+1)+" às "+pad(d.getHours())+":"+pad(d.getMinutes())}
 function renderFB(){
-  if(cur>=D.length){fb.style.display="none";return}
-  var k=DK[cur],dia=D[cur].d.toLowerCase()+"-feira",sent=+LSget("t.fbs."+k)||0;
+  if(TPL||cur>=D.length){fb.style.display="none";return}
+  var k=D[cur].d.slice(0,3).toLowerCase(),dia=D[cur].d.toLowerCase()+"-feira",sent=+LSget("t.fbs."+k)||0;
   fb.style.display="";
-  fb.innerHTML='<h2>Feedback de '+dia+'</h2><p>Deixe seu feedback ou dúvidas para o seu professor sobre o treino de '+dia+'.</p><textarea id="fbt" placeholder="Como foi o treino? Alguma dúvida sobre os exercícios?"></textarea><div class="acts"><button class="tbtn" id="fbsend">Enviar ao professor</button></div><div class="ok" id="fbok"></div>';
+  fb.innerHTML='<h2>Feedback de '+dia+'</h2><p>Deixe seu feedback ou dúvidas para o seu professor sobre o treino de '+dia+'.</p><textarea id="fbt" placeholder="Como foi o treino? Alguma dúvida sobre os exercícios?"></textarea><input id="fbc" placeholder="Como posso te responder? (WhatsApp ou e-mail, opcional)" style="width:100%;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;font-size:.88rem"><div class="acts"><button class="tbtn" id="fbsend">Enviar ao professor</button></div><div class="ok" id="fbok"></div>';
   var ta=document.getElementById("fbt"),ok=document.getElementById("fbok");
   ta.value=LSget("t.fb."+k)||"";
   ta.oninput=function(){LSset("t.fb."+k,ta.value)};
+  var fc=document.getElementById("fbc");if(fc){fc.value=LSget("t.ct")||"";fc.oninput=function(){LSset("t.ct",fc.value)}}
   if(sent)ok.textContent="Enviado em "+fdt(sent)+" ✓ (você pode editar e enviar de novo)";
-  document.getElementById("fbsend").onclick=function(){
+  document.getElementById("fbsend").onclick=async function(){
     var txt=ta.value.trim();
     if(!txt){ok.textContent="Escreva seu feedback antes de enviar.";return}
-    if(FEEDBACK_EMAIL.indexOf("@")<0){ok.textContent="Envio ainda não configurado.";return}
+    var kgs=getKg(),lines=[];D[cur].e.forEach(function(e){var v=(kgs[D[cur].d+"|"+e[0]]||{}).v;if(v)lines.push(e[0]+": "+v+" kg")});
+    var ct=((document.getElementById("fbc")||{}).value||"").trim(),now=Date.now(),dia=D[cur].d+"-feira";
+    var body={aluno:NOME,dia:dia,feedback:txt,cargas:lines.join("\n")||"(nenhuma carga anotada)",contato:ct||"(não informado)",_subject:"Feedback – "+NOME+" – "+dia};
     ok.textContent="Enviando…";
-    var t=tState(),c=getChecks(),n=0;D[cur].e.forEach(function(e,j){if(c[cur+"-"+j])n++});
-    var body={_subject:"Feedback – "+NOME+" – "+dia,_template:"table",aluno:NOME,dia:dia,mensagem:txt,exercicios_marcados:n+" de "+D[cur].e.length};
-    if(t.st&&t.en)body.tempo_de_treino=fmt(t.en-t.st);
-    fetch("https://formsubmit.co/ajax/"+encodeURIComponent(FEEDBACK_EMAIL),{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(body)})
-      .then(function(r){if(!r.ok)throw new Error("x");return r.json()})
-      .then(function(){var now=Date.now();LSset("t.fbs."+k,String(now));ok.textContent="Enviado em "+fdt(now)+" ✓"})
-      .catch(function(){ok.textContent="Não foi possível enviar agora. Seu texto continua salvo; tente de novo."});
+    try{
+      if(!API_URL)throw new Error("noapi");
+      var r=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({tipo:"feedback",id:API_ID,nome:NOME,dia:dia,texto:txt,contato:ct,cargas:body.cargas})});
+      var j=await r.json();if(!j||!j.ok)throw new Error("http");
+      LSset("t.fbs."+k,String(now));ok.textContent="Enviado em "+fdt(now)+" ✓";
+    }catch(err){
+      var mb="Aluno: "+NOME+"\nDia: "+dia+"\n\nFeedback:\n"+txt+"\n\nCargas:\n"+body.cargas+"\n\nContato: "+body.contato;
+      location.href="mailto:"+PROF_EMAIL+"?subject="+encodeURIComponent(body._subject)+"&body="+encodeURIComponent(mb);
+      ok.textContent="Abrimos seu e-mail com a mensagem pronta. Toque em enviar por lá.";
+    }
   };
 }
+async function showFbs(){
+  cur=D.length+1;
+  [].forEach.call(tabs.children,function(b,j){b.className=j===cur?"on":""});
+  fb.style.display="none";
+  app.innerHTML='<div class="cal"><h2>Feedbacks dos alunos</h2><p class="per">Carregando…</p></div>';
+  
+  var h='<div class="cal"><h2>Feedbacks dos alunos</h2><p class="per">Tudo que os alunos enviaram, por dia de treino.</p>',n=0;
+  try{
+    var q=await dbx.collection("feedback").get();
+    q.docs.forEach(function(doc){
+      var v=doc.data()||{},items=[];
+      DK.forEach(function(k,i){if(v[k]&&v[k].t)items.push([i,v[k]])});
+      items.sort(function(a,b){return b[1].at-a[1].at});
+      items.forEach(function(it){n++;h+='<div class="fbi"><b>'+esc(v.nome||"Aluno")+' — '+esc(["segunda","terça","quarta","quinta","sexta"][it[0]])+'-feira</b><small>'+fdt(it[1].at)+'</small><div>'+esc(it[1].t)+'</div></div>'});
+    });
+  }catch(e){h+='<p class="empty">Não consegui carregar os feedbacks agora.</p>'}
+  if(!n)h+='<p class="empty">Nenhum feedback recebido ainda.</p>';
+  h+='<button class="tbtn out" id="fbrel">Atualizar</button></div>';
+  if(cur!==D.length+1)return;
+  app.innerHTML=h;
+  var r=document.getElementById("fbrel");if(r)r.onclick=showFbs;
+}
+function addFbTab(){
+  if(!dbx)return;
+  var b=document.createElement("button");b.textContent="💬 Feedbacks";b.onclick=function(){editing=null;msg="";show(D.length+1)};tabs.appendChild(b);
+  
+}
 function initDB(){}
-D.forEach(function(x,i){var b=document.createElement("button");b.textContent=x.d;b.onclick=function(){editing=null;msg="";show(i)};tabs.appendChild(b)});
-var fq=document.createElement("button");fq.textContent="📅 Frequência";fq.onclick=function(){editing=null;msg="";show(D.length)};tabs.appendChild(fq);
-var hh=(location.hash||"").slice(1),s=0;D.forEach(function(x,i){if(x.d.toLowerCase()===hh)s=i});if(hh==="frequencia")s=D.length;
-(function(){var td=new Date(),t=new Date(td.getFullYear(),td.getMonth(),td.getDate());if(t>=START){var h=getHist(),ch=false,lim=dkey(START);for(var k in h){if(k<lim){delete h[k];ch=true}}if(ch)LSset("t.hist",JSON.stringify(h))}})();
-var t0=tState();if(t0.st&&t0.en)recordSession(t0.st,t0.en);
-show(s);renderTimer();initDB();
+var homeEls=function(){return document.querySelectorAll(".hint,.stick,footer")};
+function slug(t){return t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
+function route(){openS(DB.a[0])}
+function home(){
+  SID=null;PX="";CUR=null;document.getElementById("gen").innerHTML="";D=[];fb.style.display="none";document.title="Treino";
+  [].forEach.call(homeEls(),function(e){e.style.display="none"});
+  document.getElementById("lbl").textContent="";
+  document.getElementById("aluno").textContent=owner?"Seus alunos":"Peça ao seu professor o link do seu treino.";
+  if(!owner){app.innerHTML="";return}
+  if(hp===1){homeLib();return}
+  if(hp===2){homeTr();return}
+  var h=tbar()+'<div class="bar">Link de cada aluno: o endereço desta página seguido de # e o código do aluno (ex.: #raphael-ishii).</div>';
+  DB.a.forEach(function(x){h+='<div class="ex"><b>'+esc(x.n)+'</b><p>Código do link: #'+esc(x.id)+'</p><button class="go" data-o="'+esc(x.id)+'">Abrir treino</button></div>'});
+  h+='<div class="own" style="margin-top:14px"><div class="row"><input id="nn" placeholder="Nome"><button id="na">+ Cadastrar</button></div></div>';
+  if(msg)h+='<div class="msg">'+esc(msg)+'</div>';
+  app.innerHTML=h;bindTabs();
+  [].forEach.call(app.querySelectorAll("[data-o]"),function(b){b.onclick=function(){location.hash=b.getAttribute("data-o")}});
+  document.getElementById("na").onclick=function(){
+    var n=document.getElementById("nn").value.trim(),id=slug(n);
+    if(!id){msg="Escreva o nome do aluno";home();return}
+    var b=id,k=2;while(DB.a.some(function(x){return x.id===id})){id=b+"-"+k++}
+    DB.a.push({id:id,n:n,treino:DB.a[0].treino.map(function(x){return {d:x.d,f:"",e:[]}})});msg="";home();save();
+  };
+}
+var hp=0,tx=0,ty=0,el=-1,TPL=false,CUR=null,genEd=false;
+function tbar(){return '<nav class="tabs"><button class="'+(hp===0?'on':'')+'" data-hp="0">👥 Alunos</button><button class="'+(hp===1?'on':'')+'" data-hp="1">🏋️ Exercícios</button><button class="'+(hp===2?'on':'')+'" data-hp="2">📋 Biblioteca de treinos</button></nav>'}
+function bindTabs(){[].forEach.call(app.querySelectorAll("[data-hp]"),function(b){b.onclick=function(){hp=+b.getAttribute("data-hp");msg="";home()}})}
+document.addEventListener("touchstart",function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+document.addEventListener("touchend",function(e){if(SID||!owner)return;var t=e.changedTouches[0],dx=t.clientX-tx,dy=t.clientY-ty;if(Math.abs(dx)>60&&Math.abs(dx)>1.5*Math.abs(dy)){var n=Math.max(0,Math.min(2,hp+(dx>0?1:-1)));if(n!==hp){hp=n;msg="";home()}}},{passive:true});
+function homeTr(){
+  DB.tr=DB.tr||[];
+  var h=tbar()+'<div class="bar">Cadastre modelos de treino. Toque em Abrir treino para montar os exercícios.</div>';
+  DB.tr.forEach(function(x){h+='<div class="ex"><b>'+esc(x.n)+'</b><div class="ind" style="margin-left:0;margin-top:8px"><button class="go" data-o="'+esc(x.id)+'">Abrir treino</button> <button class="alt" data-td="'+esc(x.id)+'">Remover</button></div></div>'});
+  if(!DB.tr.length)h+='<p class="empty">Nenhum treino cadastrado ainda.</p>';
+  h+='<div class="own" style="margin-top:14px"><div class="row"><input id="tn" placeholder="Nome do treino"><button id="ta">+ Cadastrar</button></div></div>';
+  if(msg)h+='<div class="msg">'+esc(msg)+'</div>';
+  app.innerHTML=h;bindTabs();
+  [].forEach.call(app.querySelectorAll("[data-o]"),function(b){b.onclick=function(){location.hash=b.getAttribute("data-o")}});
+  [].forEach.call(app.querySelectorAll("[data-td]"),function(b){b.onclick=function(){if(b.getAttribute("data-a")){var id=b.getAttribute("data-td");DB.tr=DB.tr.filter(function(x){return x.id!==id});homeTr();save();return}b.setAttribute("data-a","1");b.textContent="Toque de novo para remover"}});
+  document.getElementById("ta").onclick=function(){
+    var n=document.getElementById("tn").value.trim(),b="t-"+slug(n),id=b,k=2;
+    if(!slug(n)){msg="Escreva o nome do treino";homeTr();return}
+    while(DB.a.concat(DB.tr).some(function(x){return x.id===id})){id=b+"-"+k++}
+    DB.tr.push({id:id,n:n,tpl:true,treino:["Treino A","Treino B","Treino C"].map(function(d){return {d:d,f:"",e:[]}})});msg="";homeTr();save();
+  };
+}
+function homeLib(){
+  DB.lib=DB.lib||[];
+  var h=tbar()+'<div class="bar">Cadastre aqui os exercícios e o link do vídeo de cada um. Ao adicionar o exercício em um treino, o link entra sozinho.</div>';
+  DB.lib.forEach(function(z,i){h+='<div class="ex"><b>'+esc(z.n)+'</b><div class="ind" style="margin-left:0">'+(z.l?'<a class="go" href="'+esc(z.l)+'" target="_blank" rel="noopener">▶ Assistir ao vídeo</a> ':'<button class="go" data-li="'+i+'">Inserir link</button> ')+(z.l?'<button class="alt" data-li="'+i+'">Alterar</button> ':'')+'<button class="alt" data-ld="'+i+'">Remover</button>'+(el===i?'<div class="own"><div class="row"><input id="li" type="url" inputmode="url" placeholder="Cole o link do YouTube" value="'+esc(z.l||"")+'"><button data-ls="'+i+'">Salvar</button></div></div>':'')+'</div></div>'});
+  if(!DB.lib.length)h+='<p class="empty">Nenhum exercício cadastrado ainda.</p>';
+  h+='<div class="own" style="margin-top:14px"><input id="ln" placeholder="Nome do exercício"><input id="ll" type="url" inputmode="url" placeholder="Link do YouTube (https://…)" style="margin-top:6px"><button id="la" style="margin-top:6px">+ Salvar exercício</button></div>';
+  if(msg)h+='<div class="msg">'+esc(msg)+'</div>';
+  app.innerHTML=h;bindTabs();
+  [].forEach.call(app.querySelectorAll("[data-li]"),function(b){b.onclick=function(){el=+b.getAttribute("data-li");homeLib()}});
+  [].forEach.call(app.querySelectorAll("[data-ls]"),function(b){b.onclick=function(){var i=+b.getAttribute("data-ls"),v=document.getElementById("li").value.trim();if(v&&!/^https:\/\//i.test(v)){msg="O link precisa começar com https://";homeLib();return}DB.lib[i].l=v||null;el=-1;msg="";homeLib();save()}});
+  [].forEach.call(app.querySelectorAll("[data-ld]"),function(b){b.onclick=function(){if(b.getAttribute("data-a")){DB.lib.splice(+b.getAttribute("data-ld"),1);homeLib();save();return}b.setAttribute("data-a","1");b.textContent="Toque de novo para remover"}});
+  document.getElementById("la").onclick=function(){
+    var n=document.getElementById("ln").value.trim(),l=document.getElementById("ll").value.trim();
+    if(!n){msg="Escreva o nome do exercício";homeLib();return}
+    if(l&&!/^https:\/\//i.test(l)){msg="O link precisa começar com https://";homeLib();return}
+    DB.lib.push({n:n,l:l||null});DB.lib.sort(function(a,b){return a.n.localeCompare(b.n,"pt")});msg="";homeLib();save();
+  };
+}
+function renderGen(){
+  var g=document.getElementById("gen"),t=(CUR&&CUR.obs)||"";
+  if(!t&&!owner){g.innerHTML="";return}
+  var h="";
+  if(genEd){h='<div class="gen"><textarea id="gta" placeholder="Observações gerais (ex.: Frequência: segunda, quarta e sexta)" style="width:100%;min-height:160px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;font-size:.88rem">'+esc(t)+'</textarea><div style="margin-top:8px;display:flex;gap:8px"><button class="tbtn" id="gsv">Salvar</button><button class="tbtn out" id="gcx">Cancelar</button></div></div>'}
+  else{
+    if(t){var b=t.split(/\n+/).map(function(l){var m=/^([^:]{1,40}):\s*(.*)$/.exec(l);return m?'<p><b>'+esc(m[1])+':</b> '+esc(m[2])+'</p>':'<p>'+esc(l)+'</p>'}).join("");h+='<details class="gen"><summary>📌 Observações gerais</summary>'+b+'</details>'}
+    if(owner)h+='<button class="alt" id="gbtn" style="margin:0 0 10px">'+(t?'✏️ Editar observações gerais':'+ Observações gerais')+'</button>';
+  }
+  g.innerHTML=h;
+  var x=document.getElementById("gbtn");if(x)x.onclick=function(){genEd=true;renderGen()};
+  x=document.getElementById("gcx");if(x)x.onclick=function(){genEd=false;renderGen()};
+  x=document.getElementById("gsv");if(x)x.onclick=function(){CUR.obs=document.getElementById("gta").value.trim()||null;genEd=false;renderGen();save()};
+}
+function openS(a){
+  SID=a.id;PX=(a.px!==undefined?a.px:a.id+".");CUR=a;API_ID=a.api||a.id;if(a.cal)START=new Date(a.cal.i[0],a.cal.i[1],a.cal.i[2]);genEd=false;TPL=!!a.tpl;D=a.treino;NOME=a.n;cur=0;editing=null;msg="";
+  [].forEach.call(homeEls(),function(e){e.style.display=""});
+  document.getElementById("lbl").textContent=TPL?"Treino:":"Aluno:";
+  document.getElementById("aluno").textContent=a.n;
+  document.querySelector("footer").textContent=TPL?"Biblioteca de treinos • "+a.n:"Treinamento de musculação • "+a.n;
+  document.title="Treino – "+a.n;
+  tabs.innerHTML="";
+  D.forEach(function(x,i){var b=document.createElement("button");b.textContent=x.d;b.onclick=function(){editing=null;msg="";show(i)};tabs.appendChild(b)});
+  var fq=document.createElement("button");fq.textContent="📅 Frequência";fq.onclick=function(){editing=null;msg="";show(D.length)};if(!TPL)tabs.appendChild(fq);
+  if(dbx&&isAdmin&&!TPL)addFbTab();
+  if(owner){var bk=document.createElement("button");bk.textContent="← Alunos";bk.onclick=function(){location.hash=""};tabs.appendChild(bk)}
+  (function(){var td=new Date(),t=new Date(td.getFullYear(),td.getMonth(),td.getDate());if(t>=START){var h=getHist(),ch=false,lim=dkey(START);for(var k in h){if(k<lim){delete h[k];ch=true}}if(ch)setHist(h)}})();
+  var t0=tState();if(t0.st&&t0.en)recordSession(t0.st,t0.en);
+  tEl.style.display=TPL?"none":"";if(TPL)document.querySelector(".hint").style.display="none";show(0);if(!TPL)renderTimer();renderGen();pull();
+}
+route();
 </script></body></html>
